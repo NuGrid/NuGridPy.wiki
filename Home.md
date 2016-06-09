@@ -2,7 +2,7 @@
 
 ## Usage
 
-Add `NuGridPy` parent directory to the `PYTHONPATH` environment variable (just like with any other module). For example, if NuGridPy is in `$HOME/NuGrid`, add the following line to `.bashrc`:
+Add `NuGridPy` parent directory to the `PYTHONPATH` environment variable (just like with any other module). For example, if `NuGridPy` is in `$HOME/NuGrid` add the following line to your `.bashrc`:
 ```
 export PYTHONPATH=$PYTHONPATH:$HOME/NuGrid
 ```
