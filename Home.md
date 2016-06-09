@@ -7,7 +7,7 @@ Add `NuGridPy` parent directory to the `PYTHONPATH` environment variable (just l
 export PYTHONPATH=$PYTHONPATH:$HOME/NuGrid
 ```
 
-You can now use `NuGridPy` just like any other package, both in scripts or interactively. Launch `ipython --pylab` and once your session starts, import `mesa`, `nugridse` or other module module (depending on which type of data you are working with):
+You can now use `NuGridPy` just like any other package, both in scripts or interactively. Launch `ipython --pylab` and once your session starts, import `mesa`, `nugridse` or `ppn` (depending on which type of data you are working with):
 ```python
 >>> from NuGridPy import mesa as ms
 >>> from NuGridPy import utils as u
