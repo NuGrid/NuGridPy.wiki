@@ -12,15 +12,6 @@ and read the docstring:
 ```
 There are reasonable doc strings in the modules. If you have made tested and debugged improvements, we are happy to know about them and we may add them to the release available on the web page. The tools provided here are useful to us, but of course there are still many things that need attention and improvement.  We have a good list of scheduled improvements, let us know if you want to help with these. You can contact us by email: swjones@uvic.ca.
 
-## Old SVN repository
-
-NuGridPy has been migrated to this github repository from the svn
-repository. All components present here have now been removed from
-the svn. Please checkout r6619 if you would like access to the
-most recent version in the svn prior to NuGridPy's removal.
-
-MOST RECENT SVN REVISION STILL CONTAINING NUGRIDPY: r6619
-
 ## Installation
 
 Required packages:
@@ -54,7 +45,7 @@ If h5py complains about missing `hdf5.h` or `hdf5_hl.h`:
   > sudo apt-get install libhdf5-dev
 ```
 
-### Mac installation with `macports`
+### Mac installation with macports
 
 1. Install `ipython` and `pip`:
   
@@ -81,3 +72,12 @@ If h5py complains about missing `hdf5.h` or `hdf5_hl.h`:
   ```
   > export PYTHONPATH="$HOME/NuGrid"
   ```
+## Old SVN repository
+
+NuGridPy has been migrated to this github repository from the svn
+repository. All components present here have now been removed from
+the svn. Please checkout r6619 if you would like access to the
+most recent version in the svn prior to NuGridPy's removal.
+
+MOST RECENT SVN REVISION STILL CONTAINING NUGRIDPY: r6619
+
