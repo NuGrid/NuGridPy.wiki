@@ -18,3 +18,36 @@ the svn. Please checkout r6619 if you would like access to the
 most recent version in the svn prior to NuGridPy's removal.
 
 MOST RECENT SVN REVISION STILL CONTAINING NUGRIDPY: r6619
+
+## Installation
+
+Required packages:
+* standard:
+  - `xlrd`
+  - `numpy`
+  - `matplotlib`
+  - `h5py`
+  - `unittest`
+
+* python2/3 compatibility
+  - `future` (provides `past` module)
+
+Some of the packages are standard.  But you may need:
+```
+  > sudo pip(3) install -U xlrd future h5py
+```
+
+or, if you want to install in the user home directory,
+```
+  > pip(3) install --user -U xlrd future h5py
+```
+
+On Fedora python2:
+```
+  > dnf install -y h5py python2-future
+```
+
+If h5py complains about missing `hdf5.h` or `hdf5_hl.h`:
+```
+  > sudo apt-get install libhdf5-dev
+```
