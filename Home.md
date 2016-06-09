@@ -55,24 +55,27 @@ If h5py complains about missing `hdf5.h` or `hdf5_hl.h`:
 ### Mac installation with `macports`
 
 1. Install `ipython` and `pip`:
-```
+  
+  ```
   > port install py34-ipython py34-pip
   > port select --set ipython py34-ipython
   > port select --set pip py34-pip
-```
+  ```
 2. Install standard prerequisites with `pip`:
-```
+
+  ```
   > pip install -U --user numpy scipy xlrd matplotlib future unittest
-```
+  ```
 3. Install `h5py`:
-```
+
+  ```
   > port install openmpi-gcc5
   > port install hdf5 +hl +openmpi +cxx +fortran +gcc5
   > HDF5_DIR=~/macports CFLAGS="-I$HOME/macports/include/openmpi-gcc5" pip install -U --user h5py
-```
-Errors about failure to rebuild `netcdf` package can be ignored.
+  ```
+  Errors about failure to rebuild `netcdf` package can be ignored.
 
 4. Set up `PYTHONPATH` environment variable to point to the parent directory of `NuGridPy`, e.g.:
-```
+  ```
   > export PYTHONPATH="$HOME/NuGrid"
-```
+  ```
