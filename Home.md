@@ -2,12 +2,12 @@
 
 ## Usage
 
-Add `NuGridPy` parent directory to the `PYTHONPATH` environment variable (just like with any other module). For example, if `NuGridPy` is in `$HOME/NuGrid` add the following line to your `.bashrc`:
+Add `NuGridPy` parent directory to the `PYTHONPATH` environment variable (just like with any other python package). For example, if `NuGridPy` is in `$HOME/NuGrid` add the following line to your `.bashrc`:
 ```
 export PYTHONPATH=$PYTHONPATH:$HOME/NuGrid
 ```
 
-Once your session starts, import `mesa`, `nugridse` or `ppn` module (depending on which type of data you are working with):
+You can now use `NuGridPy` just like any other package, both in scripts or interactively. Launch `ipython --pylab` and once your session starts, import `mesa`, `nugridse` or other module module (depending on which type of data you are working with):
 ```python
 >>> from NuGridPy import mesa as ms
 >>> from NuGridPy import utils as u
