@@ -1,5 +1,7 @@
 `NuGridPy` is a Python package containing tools to access and analyse (e.g. plot) various output formats (including the hdf5-based se format) from NuGrid codes (mppnp and ppn) and from the MESA stellar evolution code. In principle the NuGridPy package can be used on any stellar evolution code output if the tools to write se hdf5 files available on the NuGrid web page are used.  The mesa.py module will work with MESA ASCII output in the 'LOGS' directory. These modules were written with an interactive work mode in mind, in particular taking advantage of the interactive ipython session that we usually start with `ipython --pylab` or inside an ipython notebook.
 
+## Usage
+
 Once your session starts, import `mesa`, `nugridse` or `ppn` module (depending on which type of data you are working with):
 ```python
 >>> from NuGridPy import mesa as ms
