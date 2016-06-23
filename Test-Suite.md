@@ -15,3 +15,11 @@ And you're done! A test script can contain any number of test classes, and a tes
 ## Other tests
 
 Other python test packages such as `nosetest` are being investigated and may be implemented in the future. Jupyter (ipython) notebooks can also be useful for testing and are implemented into the test suite with Travis CI using `nbconvert` and executed independently of the unit tests. 
+
+## Running the tests
+
+The test suite will run automatically through Travis CI with each commit or pull request to the NuGridPy repository. Which tests are run can be customized by editing the `.travis.yml` script. If you'd like to run the tests manually, take the following steps:
+
+1. Ensure your PYTHONPATH is pointing to the NuGridPy parent directory
+2. Ensure your current local directory location is not within the NuGridPy directory.
+3. Issue the command `python -m NuGridPy.<testdirectory>.<test>` where <testdirectory> is the directory containing your tests and <test> is the `.py` test script that you'd like to execute. 
