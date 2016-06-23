@@ -1,0 +1,17 @@
+# NuGridPy Test Platform
+
+NuGridPy uses python's `unittest` framework to do most of its regression testing. Jupyter notebooks provide additional testing, and the execution of these unit tests and notebooks is done through Travis CI. For information on NuGrid's regression testing platform in general, see the NuGridDoc regression testing page.
+
+## unittest
+
+Python's `unittest` package is a modular testing framework which allows python scripts to be aggregated together into test cases (`unittest.TestCase`) and ultimately a test suite. The documentation for the `unittest` module is available [here](https://docs.python.org/2.7/library/unittest.html). A general outline of how to build a unit test for NuGridPy is as follows:
+
+1. Make a new python script, e.g. `tests.py`, and import `unittest`.
+2. Define a test class and pass it the TestCase object, e.g. `class TestPlots(unittest.TestCase)`
+3. Within this class, define any number of test functions the same as you would define a regular python function, e.g. `def test_abu_chart(<args>):`
+
+And you're done! A test script can contain any number of test classes, and a test class can contain any number of test functions. The tests themselves live in their own directory within the NuGridPy repository. 
+
+## Other tests
+
+Other python test packages such as `nosetest` are being investigated and may be implemented in the future. Jupyter (ipython) notebooks can also be useful for testing and are implemented into the test suite with Travis CI using `nbconvert` and executed independently of the unit tests. 
