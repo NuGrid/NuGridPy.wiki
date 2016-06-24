@@ -22,4 +22,4 @@ The test suite will run automatically through Travis CI with each commit or pull
 
 1. Ensure your PYTHONPATH is pointing to the NuGridPy parent directory
 2. Ensure your current local directory location is not within the NuGridPy directory.
-3. Issue the command `python -m NuGridPy.testdirectory.test` where `testdirectory` is the directory containing your tests and `test` is the `.py` test script that you'd like to execute. 
+3. Issue the command `python -m NuGridPy.regression_tests.test` where `test` is the `.py` test script that you'd like to execute. 
