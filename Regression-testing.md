@@ -23,6 +23,8 @@ Other python test packages such as `nosetest` are being investigated and may be 
 
 The test suite will run automatically through Travis CI with each commit or pull request to the NuGridPy repository. Which tests are run can be customized by editing the `.travis.yml` script. If you'd like to run the tests manually, take the following steps:
 
-1. Ensure your PYTHONPATH is pointing to the NuGridPy parent directory
+1. Ensure your PYTHONPATH is pointing to the NuGridPy parent directory.
 2. Ensure your current local directory location is not within the NuGridPy directory.
 3. Issue the command `python -m NuGridPy.regression_tests.test` where `test` is the `.py` test script that you'd like to execute. 
+
+If the python script crashes during the test, Travis CI will consider that the test failed.  In case the results of a test function are not the expected ones, you can force the test suite to fail by adding `sys.exit(1)` in the python script.  Note that you need to import the `sys` package first.
