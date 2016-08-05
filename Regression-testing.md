@@ -9,9 +9,11 @@ Python's `unittest` package is a modular testing framework which allows python s
 1. Make a new python script, e.g. `tests.py`, and import `unittest`.
 2. Define a test class and pass it the TestCase object, e.g. `class TestPlots(unittest.TestCase)`
 3. Within this class, define any number of test functions the same as you would define a regular python function, e.g. `def test_abu_chart(<args>):`
-4. At the end of the python script, outside the class definition, add
->>> if __name__=='__main__':
->>>     unittest.main()
+4. At the end of the python script, outside the class definition, add:
+
+   if \_\_name\_\_=='__main__':
+
+       unittest.main()
 
 And you're done! A test script can contain any number of test classes, and a test class can contain any number of test functions. The tests themselves live in their own directory within the NuGridPy repository. 
 
