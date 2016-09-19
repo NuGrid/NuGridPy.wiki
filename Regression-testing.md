@@ -29,4 +29,4 @@ The test suite will run automatically through Travis CI with each commit or pull
 
 If the python script crashes during the test, Travis CI will consider that the test failed.  If the script does not crash, but the results of a test function are not the expected ones, you can force the test suite to fail by adding `sys.exit(1)` in the python script.  Note that you need to import the `sys` package first.
 
-*To run a single test case by hand simply execute `python -m NuGridPy.regression_tests.test test_case`
+*To run a single test case by hand simply execute `python -m NuGridPy.regression_tests.test test_case_name`
