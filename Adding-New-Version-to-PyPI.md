@@ -1,7 +1,7 @@
-# Adding to PyPi
+# Adding to PyPI
 
 
-To upload to PyPi you need a .pypirc in your home directory. It gives the python package that uploads to PyPi, setuptools, some info about your PyPi repository.
+To upload to PyPi you need a .pypirc in your home directory. It gives the python package that uploads to PyPI, setuptools, some info about your PyPI repository.
 
 
 This is my .pypirc
