@@ -10,12 +10,12 @@ Updating the PyPI version
      GitHub repo release
    * uncomment line `long_description=...`
 3. create README.rst file if README.md has been updated
-   pandoc --from=markdown --to=rst --output=README.rst README.md
+   `pandoc --from=markdown --to=rst --output=README.rst README.md`
 4. test upload
-   python setup.py sdist upload -r pypitest
+   `python setup.py sdist upload -r pypitest`
    and check on https://testpypi.python.org/pypi/NuGridpy
 5. upload for real
-   python setup.py sdist upload -r pypi
+   `python setup.py sdist upload -r pypi`
    and check on https://pypi.python.org/pypi/NuGridpy   
 
 
