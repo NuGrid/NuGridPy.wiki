@@ -5,8 +5,10 @@ Updating the PyPI version
     See below. User and passwd information are on the 
     [NuGrid for Members](http://www.nugridstars.org/general-info-for-members) plone page
 1. make a GitHub release on the GitHub page
-2. update setup.py file, editing for example the version number to match the
-   GitHub repo release
+2. update setup.py file
+   * editing for example the version number to match the
+     GitHub repo release
+   * uncomment line `long_description=...`
 3. create README.rst file if README.md has been updated
    pandoc --from=markdown --to=rst --output=README.rst README.md
 4. test upload
